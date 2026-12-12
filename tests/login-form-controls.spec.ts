@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Login form UI and keyboard behavior', () => {
-  test.use({ trace: 'off' });
+  test.use({ trace: 'on' });
 
   test('Verify username and password labels, names and visibility', async ({ page }) => {
     const baseUrl = process.env.BASE_URL;
