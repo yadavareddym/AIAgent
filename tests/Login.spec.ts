@@ -10,7 +10,7 @@ function loginCredentials(): { username: string; password: string } | undefined 
 }
 
 test.describe('ERP Login Test Plan', () => {
-  test.use({ trace: 'off' });
+  test.use({ trace: 'on' });
 
   test.beforeEach(async ({ adminLoginPage }) => {
     test.skip(!process.env.BASE_URL, 'Set BASE_URL to the ERP login URL.');
