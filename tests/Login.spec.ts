@@ -1,4 +1,4 @@
-import { test, expect } from './fixtures/ERPFixtures';
+import { test, expect } from '../fixtures/ERPFixtures';
 
 const syntheticUsername = 'qa_nonexistent_user';
 const syntheticPassword = 'synthetic-invalid-password';
